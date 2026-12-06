@@ -1,0 +1,3 @@
+⚠️ UYARI: Test ve Prototip Amaçlıdır
+
+Bu depo, yerel olarak geliştirilen deneysel ve temel seviyede bir yapay zeka prototipidir (Alex Alpha 0.1). Gerçek bir yapay zeka modeli veya dil modeli değildir; önceden belirlenmiş sabit bir konuşma akışı ve mantıksal döngü üzerine kurulmuştur. Üretim ortamı (production) veya resmi kullanım için uygun değildir.
